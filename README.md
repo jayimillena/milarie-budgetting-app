@@ -29,7 +29,7 @@ Ensure you have the following installed on your local machine before getting sta
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/your-username/milarie-budgetting-App.git
+   git clone https://github.com/your-username/milarie-budgetting-app.git
    cd milarie-Budgetting App
    ```
 
