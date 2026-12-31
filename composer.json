@@ -4,7 +4,7 @@
     "description": "Household budgeting app built on the TALL stack.",
     "license": "proprietary",
     "require": {
-        "php": "^8.5.14",
+        "php": "^8.5",
         "laravel/framework": "^13.0",
         "livewire/livewire": "^4.0"
     },
@@ -51,7 +51,7 @@
         "optimize-autoloader": true,
         "sort-packages": true,
         "platform": {
-            "php": "8.5.14"
+            "php": "8.5.0"
         }
     },
     "minimum-stability": "stable",
