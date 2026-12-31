@@ -1,6 +1,6 @@
-# Milarie Ipon
+# Milarie Budgetting App
 
-A lightweight, personal savings ("ipon") and goal-tracking web application built on the Laravel framework. Designed to help users log deposits, set financial targets, and monitor their saving milestones effortlessly.
+A lightweight, personal savings ("Budgetting App") and goal-tracking web application built on the Laravel framework. Designed to help users log deposits, set financial targets, and monitor their saving milestones effortlessly.
 
 ---
 
@@ -29,8 +29,8 @@ Ensure you have the following installed on your local machine before getting sta
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/your-username/milarie-ipon.git
-   cd milarie-ipon
+   git clone https://github.com/your-username/milarie-budgetting-App.git
+   cd milarie-Budgetting App
    ```
 
 2. **Install PHP dependencies**
@@ -57,7 +57,7 @@ Ensure you have the following installed on your local machine before getting sta
    Ensure your `.env` matches the local configuration below:
 
    ```env
-   APP_NAME="Milarie Ipon"
+   APP_NAME="Milarie Budgetting App"
    APP_ENV=local
    APP_KEY=
    APP_DEBUG=true
@@ -67,7 +67,7 @@ Ensure you have the following installed on your local machine before getting sta
    DB_CONNECTION=mysql
    DB_HOST=127.0.0.1
    DB_PORT=3306
-   DB_DATABASE=milarie-ipon-app
+   DB_DATABASE=milarie-budgetting-app
    DB_USERNAME=root
    DB_PASSWORD=
    
@@ -85,7 +85,7 @@ Ensure you have the following installed on your local machine before getting sta
 
    *(This automatically populates `APP_KEY` in your `.env` file).*
 
-6. **Create the database & run migrations** Create an empty MySQL database named `milarie-ipon-app` (using `utf8mb4_unicode_ci` collation), then run:
+6. **Create the database & run migrations** Create an empty MySQL database named `milarie-budgetting-app` (using `utf8mb4_unicode_ci` collation), then run:
 
    ```bash
    php artisan migrate
