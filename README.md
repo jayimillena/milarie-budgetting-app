@@ -105,8 +105,6 @@ Ensure you have the following installed on your local machine before getting sta
 
 ## Key Features
 
-* **Savings Goals & Challenges:** Create custom *ipon* targets with deadlines and target amounts.
-* **Deposit & Withdrawal Logs:** Track every contribution with timestamps localized to `Asia/Manila`.
 * **Progress Overview:** Visual progress indicators showing percentage completed and remaining balance.
 * **Category Tagging:** Organize funds into dedicated buckets (e.g., Emergency Fund, Travel, Gadgets, Bills).
 
