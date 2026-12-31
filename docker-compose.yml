@@ -1,0 +1,35 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"   # this computer only: the app has no login
+    environment:
+      APP_KEY: ${APP_KEY:?Set APP_KEY in .env, see README}
+      APP_ENV: production
+      APP_DEBUG: "false"
+      DB_CONNECTION: pgsql
+      DB_HOST: db
+      DB_DATABASE: milarie
+      DB_USERNAME: milarie
+      DB_PASSWORD: ${DB_PASSWORD:-milarie-local}
+      SESSION_DRIVER: file
+      CACHE_STORE: file
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: milarie
+      POSTGRES_USER: milarie
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-milarie-local}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U milarie"]
+      interval: 3s
+      retries: 20
+
+volumes:
+  pgdata:
