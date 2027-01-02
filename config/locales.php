@@ -4,4 +4,5 @@
 return [
     'en' => 'English',
     'fil' => 'Filipino',
+    'bcl' => 'Bicolano',
 ];
